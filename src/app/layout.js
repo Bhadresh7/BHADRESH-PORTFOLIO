@@ -89,7 +89,7 @@ const THEME_INIT = `(function(){try{var t=localStorage.getItem('theme');if(!t){t
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" data-theme="dark" className={`${spaceGrotesk.variable} ${inter.variable}`}>
+    <html lang="en" data-theme="dark" suppressHydrationWarning className={`${spaceGrotesk.variable} ${inter.variable}`}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
       </head>

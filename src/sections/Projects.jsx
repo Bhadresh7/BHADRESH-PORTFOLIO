@@ -50,9 +50,7 @@ function ProjectCard({ project, index }) {
       className="grid items-center gap-10 md:grid-cols-2 md:gap-16"
     >
       {/* visual */}
-      <Link
-        href={`/work/${project.slug}`}
-        aria-label={`View ${project.title} case study`}
+      <div
         onMouseMove={handleMove}
         onMouseLeave={handleLeave}
         className={`group relative block ${reversed ? "md:order-2" : ""}`}
@@ -60,21 +58,13 @@ function ProjectCard({ project, index }) {
       >
         <motion.div
           style={{ rotateX: springRX, rotateY: springRY, transformStyle: "preserve-3d" }}
-          className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line transition-colors duration-500 group-hover:border-line-strong"
+          className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-line transition-colors duration-500 hover:border-line-strong"
         >
           <motion.div style={{ y: imageY }} className="absolute -inset-y-[8%] inset-x-0">
             <ProjectVisual project={project} />
           </motion.div>
-
-          {/* hover veil + cta */}
-          <div className="absolute inset-0 flex items-end justify-end bg-gradient-to-t from-black/70 via-transparent to-transparent p-6 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
-            <span className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-2.5 font-display text-[11px] font-semibold uppercase tracking-[0.14em] text-black">
-              View case study
-              <ArrowUpRight size={13} />
-            </span>
-          </div>
         </motion.div>
-      </Link>
+      </div>
 
       {/* copy */}
       <div className={reversed ? "md:order-1" : ""}>
@@ -86,10 +76,8 @@ function ProjectCard({ project, index }) {
           <span className="text-eyebrow">{project.role}</span>
         </div>
 
-        <h3 className="font-display text-4xl font-bold uppercase leading-[0.95] tracking-tight md:text-5xl lg:text-6xl">
-          <Link href={`/work/${project.slug}`} className="transition-colors hover:text-accent-ink">
-            {project.title}
-          </Link>
+        <h3 className="font-display text-4xl font-bold uppercase leading-[0.95] tracking-tight text-text md:text-5xl lg:text-6xl">
+          {project.title}
         </h3>
 
         <p className="mt-4 font-display text-lg text-accent-ink">{project.tagline}</p>
@@ -107,15 +95,7 @@ function ProjectCard({ project, index }) {
         </ul>
 
         <div className="mt-9 flex flex-wrap items-center gap-3">
-          <Magnetic strength={0.25}>
-            <Link
-              href={`/work/${project.slug}`}
-              className="inline-flex items-center gap-2 rounded-full border border-line-strong px-5 py-3 font-display text-[11px] font-semibold uppercase tracking-[0.14em] transition-colors hover:border-accent hover:text-accent-ink"
-            >
-              Case study
-              <ArrowUpRight size={13} />
-            </Link>
-          </Magnetic>
+
 
           {project.github && (
             <a

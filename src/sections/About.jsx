@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import Image from "next/image";
 import {
   motion,
   useInView,
@@ -57,29 +58,15 @@ export default function About() {
           <motion.div style={{ y: parallaxY }} className="md:sticky md:top-32 md:self-start">
             <Reveal>
               <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-line bg-surface">
-                {/* Replace this block with <Image src="/portrait.jpg" … /> */}
-                <div className="absolute inset-0 bg-gradient-to-br from-accent/15 via-transparent to-transparent" />
-                <div
-                  className="absolute inset-0 opacity-40"
-                  style={{
-                    backgroundImage:
-                      "linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px)",
-                    backgroundSize: "44px 44px",
-                  }}
+                <Image
+                  src="/profile.jpg"
+                  alt={profile.fullName}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                  priority
                 />
-                <div className="absolute inset-0 flex flex-col justify-end p-8">
-                  <span className="text-eyebrow mb-3">Currently</span>
-                  <p className="font-display text-2xl font-bold leading-tight tracking-tight md:text-3xl">
-                    Technical Trainer
-                    <br />
-                    &amp; Developer at
-                    <br />
-                    <span className="text-accent-ink">Ocean Academy</span>
-                  </p>
-                </div>
-                {/* corner ticks */}
-                <span className="absolute left-5 top-5 h-6 w-6 border-l border-t border-accent/50" />
-                <span className="absolute right-5 top-5 h-6 w-6 border-r border-t border-accent/50" />
+                <div className="absolute inset-0 border border-line-strong rounded-2xl pointer-events-none" />
               </div>
             </Reveal>
           </motion.div>
@@ -112,23 +99,25 @@ export default function About() {
         </div>
 
         {/* stats */}
-        <div className="mt-28 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
-          {about.stats.map((stat, i) => (
-            <motion.div
-              key={stat.label}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={VIEWPORT}
-              transition={{ duration: 0.7, ease: EASE, delay: i * 0.08 }}
-              className="group bg-bg p-7 transition-colors duration-500 hover:bg-surface md:p-10"
-            >
-              <p className="font-display text-4xl font-bold tracking-tight md:text-6xl">
-                <Counter value={stat.value} suffix={stat.suffix} />
-              </p>
-              <p className="mt-3 text-xs uppercase tracking-[0.16em] text-muted">{stat.label}</p>
-            </motion.div>
-          ))}
-        </div>
+        {about.stats && about.stats.length > 0 && (
+          <div className="mt-28 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-4">
+            {about.stats.map((stat, i) => (
+              <motion.div
+                key={stat.label}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={VIEWPORT}
+                transition={{ duration: 0.7, ease: EASE, delay: i * 0.08 }}
+                className="group bg-bg p-7 transition-colors duration-500 hover:bg-surface md:p-10"
+              >
+                <p className="font-display text-4xl font-bold tracking-tight md:text-6xl">
+                  <Counter value={stat.value} suffix={stat.suffix} />
+                </p>
+                <p className="mt-3 text-xs uppercase tracking-[0.16em] text-muted">{stat.label}</p>
+              </motion.div>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   );

@@ -139,7 +139,7 @@ export default function Experience() {
           />
           <div className="space-y-8">
             {experience.map((job, i) => (
-              <TimelineCard key={job.company} job={job} index={i} />
+              <TimelineCard key={`${job.company}-${job.role}`} job={job} index={i} />
             ))}
           </div>
         </div>

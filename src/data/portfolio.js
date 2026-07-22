@@ -5,11 +5,11 @@
 
 export const profile = {
   name: "Bhadresh",
-  fullName: "Bhadresh Kumar",
+  fullName: "Bhadresh",
   title: "Full Stack Developer · Flutter Developer · Technical Trainer",
   location: "Puducherry, India",
-  email: "hello@bhadresh.dev",
-  phone: "+91 00000 00000",
+  email: "bhadreshpalani19@gmail.com",
+  phone: "+91 8523989764",
   resumeUrl: "/resume.pdf",
   intro:
     "I build products end to end — mobile apps that feel native, backends that stay up, and AI features that actually ship. Then I teach other people how to do the same.",
@@ -21,15 +21,13 @@ export const profile = {
   typingRoles: [
     "Full Stack Developer",
     "Flutter Developer",
-    "AI Engineer",
     "Technical Trainer",
     "Problem Solver",
   ],
   socials: [
-    { label: "GitHub", href: "https://github.com/bhadresh", icon: "github" },
-    { label: "LinkedIn", href: "https://linkedin.com/in/bhadresh", icon: "linkedin" },
-    { label: "X", href: "https://x.com/bhadresh", icon: "twitter" },
-    { label: "Email", href: "mailto:hello@bhadresh.dev", icon: "mail" },
+    { label: "GitHub", href: "https://github.com/Bhadresh7", icon: "github" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/bhadresh-p-bb426024b/", icon: "linkedin" },
+    { label: "Email", href: "mailto:bhadreshpalani19@gmail.com", icon: "mail" },
   ],
 };
 
@@ -40,19 +38,15 @@ export const about = {
     "I started out writing small Flutter apps to solve problems I personally had. That habit never left — most of what I've built since began as somebody's actual, concrete frustration rather than a feature request.",
     "Today I work across the stack: Flutter and Firebase on the front, Spring Boot and Node.js behind it, and increasingly a layer of applied ML in between. I'm the person on the team who cares about the part everyone else calls done — the empty states, the offline case, the 200ms of jank nobody wants to chase.",
     "I also train. As a Technical Trainer at Ocean Academy I've taken cohorts of students from their first `main()` to shipping real apps, and teaching has made me a sharper engineer than any framework ever did.",
+    "I am also passionate about Artificial Intelligence and developer tools. I have built a self-hosted AI infrastructure using MCP, LM Studio, FastMCP, FastAPI, and a locally hosted Gemma model, enabling secure remote AI interactions and tool execution. Currently, I am actively exploring automation tools to streamline workflows and enhance system efficiency. I am currently focusing on building automated systems to reduce manual interventions in development and deployment lifecycles.",
   ],
-  stats: [
-    { value: 32, suffix: "+", label: "Projects Completed" },
-    { value: 24, suffix: "+", label: "Technologies Used" },
-    { value: 300, suffix: "+", label: "Students Mentored" },
-    { value: 1200, suffix: "+", label: "GitHub Contributions" },
-  ],
+
 };
 
 export const skills = [
   {
     category: "Programming",
-    items: ["Dart", "JavaScript", "TypeScript", "Java", "Python", "SQL", "Kotlin"],
+    items: ["Dart", "JavaScript", "Java", "SQL"],
   },
   {
     category: "Frontend",
@@ -60,69 +54,81 @@ export const skills = [
   },
   {
     category: "Backend",
-    items: ["Spring Boot", "Node.js", "Express", "REST APIs", "GraphQL", "WebSockets"],
+    items: ["Spring Boot", "Node.js", "Express", "REST APIs"],
   },
   {
     category: "Mobile",
-    items: ["Flutter", "Riverpod", "BLoC", "Android", "iOS", "Play Store Deploy"],
+    items: ["Flutter", "Android", "Provider", "Play Store Deploy"],
   },
   {
     category: "Databases",
-    items: ["Firebase", "PostgreSQL", "MySQL", "MongoDB", "Hive", "Redis"],
-  },
-  {
-    category: "AI / Machine Learning",
-    items: ["TensorFlow Lite", "OpenCV", "OCR", "LangChain", "Claude API", "Prompt Engineering"],
+    items: ["Firebase", "PostgreSQL", "MySQL", "Hive"],
   },
   {
     category: "Cloud",
-    items: ["Firebase Cloud", "AWS EC2", "Vercel", "Cloud Functions", "Cloudinary"],
+    items: ["Firebase Cloud", "Hostinger VPS", "GCP", "Vercel", "Cloud Functions"],
   },
   {
     category: "Tools",
-    items: ["Git", "GitHub Actions", "Docker", "Postman", "Figma", "Jira"],
+    items: ["Git", "GitHub", "Docker", "Postman", "Figma"],
   },
 ];
 
 export const experience = [
   {
     company: "Ocean Academy",
-    role: "Technical Trainer & Developer",
-    duration: "2023 — Present",
+    role: "Part-Time Technical Trainer",
+    duration: "Sep 2025 — Present · 11 mos",
     location: "Puducherry, India",
     summary:
-      "Lead trainer for the mobile and full-stack tracks, while building and shipping client production apps for the academy's development wing.",
+      "Lead trainer for the mobile and full-stack tracks, guiding students toward successful careers in the software industry.",
     responsibilities: [
       "Design and deliver the Flutter, Java and full-stack curriculum for cohorts of 30–40 students.",
-      "Build production mobile and web applications for academy clients, end to end.",
       "Run weekly code reviews and pair-programming clinics with junior developers.",
-      "Own release engineering: CI pipelines, Play Store submissions and crash triage.",
+    ],
+    technologies: ["Java", "Spring Boot", "Flutter", "PostgreSQL"],
+    achievements: [
+      "Mentored 50+ students.",
+    ],
+  },
+  {
+    company: "Ocean Academy",
+    role: "Full-Time Software Developer",
+    duration: "Sep 2024 — Sep 2025 · 1 yr 1 mo",
+    location: "Puducherry, India",
+    summary:
+      "Built and shipped client production apps for the academy's development wing.",
+    responsibilities: [
+      "Built production mobile and web applications for academy clients, end to end.",
+      "Owned release engineering: CI pipelines, Play Store submissions and crash triage.",
+      "Trained students on Java Full Stack Development.",
     ],
     technologies: ["Flutter", "Dart", "Firebase", "Spring Boot", "Node.js", "MySQL", "Git"],
     achievements: [
-      "Mentored 300+ students, with 70%+ of the placement cohort landing developer roles.",
-      "Shipped 12 production apps, including two government-facing civic platforms.",
+      "Shipped 3 production level apps, including two government-facing civic platforms.",
       "Cut average app cold-start time by 40% through a state-management refactor.",
     ],
   },
   {
-    company: "Freelance / Independent",
-    role: "Full Stack & Mobile Developer",
-    duration: "2022 — 2023",
-    location: "Remote",
+    company: "Levitate Studios",
+    role: "Flutter & Backend Developer Intern",
+    duration: "Sep 2025 — Apr 2026 · 8 mos",
+    location: "Puducherry, India (Hybrid)",
     summary:
-      "Worked directly with early-stage founders and small businesses to take products from a whiteboard sketch to the store listing.",
+      "While working as an Intern at Levitate Studios, I gained hands-on experience in Node.js for backend development and PostgreSQL for database management. I deployed and managed applications on Hostinger VPS, configured OpenLiteSpeed servers, and implemented cron jobs to automate scheduled tasks.",
     responsibilities: [
-      "Scoped and delivered cross-platform Flutter apps for startup and SMB clients.",
-      "Built REST backends with Node.js and Firebase, including auth and payments.",
-      "Handled deployment, analytics instrumentation and post-launch iteration.",
+      "Developed the backend for Farm-Thoughts, a milk delivery system, using Node.js and PostgreSQL.",
+      "Deployed and managed applications on Hostinger VPS and configured OpenLiteSpeed servers.",
+      "Implemented cron jobs to automate scheduled tasks and regular maintenance.",
+      "Explored and configured Flutter Web deployment for real-world production environments.",
     ],
-    technologies: ["Flutter", "Firebase", "Node.js", "Express", "MongoDB", "Razorpay"],
+    technologies: ["Node.js", "PostgreSQL", "Hostinger VPS", "OpenLiteSpeed", "Flutter Web"],
     achievements: [
-      "Delivered 15+ client projects with a 100% on-time launch record.",
-      "Built a real-time chat stack later reused as the foundation for S.K.I.N.",
+      "Successfully built and deployed the backend architecture for a production milk delivery system (Farm-Thoughts).",
+      "Strengthened server-side infrastructure by implementing automated cron jobs and optimized OpenLiteSpeed configurations.",
     ],
   },
+
 ];
 
 export const projects = [
@@ -138,20 +144,102 @@ export const projects = [
     problem:
       "Verifying a stack of student certificates was a manual, error-prone job — someone reading serial numbers off paper and typing them into a spreadsheet. It took hours, and forged certificates slipped through regularly.",
     solution:
-      "CertScan puts a camera between the paper and the database. An on-device OCR pass extracts the credential ID, issuer and holder name; the backend cross-checks it against the issuing registry and returns a signed verification result. Bulk mode processes an entire batch from a single multi-page scan.",
+      "CertScan puts a camera between the paper and the database. A server-side OCR pass using Python and Flask extracts the credential ID, issuer and holder name; the backend cross-checks it against the issuing registry and returns a signed verification result. Bulk mode processes an entire batch from a single multi-page scan.",
     outcome:
       "Verification time dropped from roughly four minutes per certificate to under two seconds, and the audit trail is now automatic rather than reconstructed after the fact.",
     features: [
-      "On-device OCR with automatic edge detection and perspective correction",
+      "Server-side OCR processing using Python and Flask",
       "Registry cross-validation with a tamper-evident verification log",
-      "Bulk batch scanning for multi-certificate verification runs",
+      "Integration with Google Apps Script for Google Drive and Sheets data management",
       "Offline-first queue that syncs results when connectivity returns",
-      "Role-based admin dashboard with exportable audit reports",
+      "Role-based admin dashboard built with React.js",
     ],
-    tech: ["Flutter", "Dart", "Firebase", "Google ML Kit", "Spring Boot", "PostgreSQL"],
+    tech: ["React.js", "Firebase", "Google Apps Script", "Python", "Flask"],
     github: "https://github.com/bhadresh/ibm-certscan",
-    demo: "",
+    demo: "https://checkcert.in",
     gradient: "from-[#F5CA56]/25 via-[#F5CA56]/5 to-transparent",
+    featured: true,
+  },
+  {
+    slug: "farm-thoughts",
+    title: "Farm-Thoughts",
+    tagline: "A scalable milk delivery system.",
+    year: "2026",
+    role: "Backend Developer",
+    accentIcon: "database",
+    summary:
+      "A milk delivery platform built to handle recurring orders, customer subscriptions, and automated scheduling for daily deliveries.",
+    problem:
+      "Managing daily milk deliveries required significant manual coordination, leading to errors in subscription tracking, missed deliveries, and inefficient billing.",
+    solution:
+      "I developed a robust backend architecture that automated subscription tracking and daily delivery schedules. By leveraging cron jobs and a PostgreSQL database, the system efficiently handles recurring tasks and provides reliable data for delivery routing.",
+    outcome:
+      "The backend infrastructure stabilized the delivery operations, drastically reducing manual scheduling errors and providing a scalable foundation for the platform's growth.",
+    features: [
+      "Subscription and recurring order management",
+      "Automated cron jobs for daily scheduling and maintenance",
+      "Robust REST API for mobile and web clients",
+      "Deployed and optimized on Hostinger VPS with OpenLiteSpeed",
+    ],
+    tech: ["Node.js", "PostgreSQL", "Hostinger VPS", "OpenLiteSpeed"],
+    github: "",
+    demo: "",
+    gradient: "from-blue-500/25 via-blue-500/5 to-transparent",
+    featured: true,
+  },
+  {
+    slug: "oa-techfest-networking",
+    title: "OA TechFest 2026 Networking Platform",
+    tagline: "Gamified networking with real-time leaderboards.",
+    year: "2026",
+    role: "Full Stack Developer",
+    accentIcon: "users",
+    summary:
+      "A gamified networking application built for OA TechFest 2026 to encourage attendees to connect, using QR codes and a real-time leaderboard system.",
+    problem:
+      "At large technical events, attendees often stay in their own groups and hesitate to network. We needed a fun, low-friction way to encourage spontaneous interactions.",
+    solution:
+      "I built a mobile-responsive web platform where each attendee receives a unique QR code. Scanning another attendee's code logs a connection and awards points, driving engagement through a live leaderboard.",
+    outcome:
+      "The platform successfully gamified the event, driving hundreds of connections and significantly increasing attendee interaction compared to previous years.",
+    features: [
+      "QR code generation and scanning for quick profile linking",
+      "Real-time leaderboard synced via Firebase",
+      "Mobile-first responsive design using Flutter Web",
+      "Instant points calculation and ranking updates",
+    ],
+    tech: ["Flutter Web", "Dart", "Firebase", "QR Codes"],
+    github: "https://github.com/Bhadresh7",
+    demo: "https://networking.oceanacademy.in/",
+    gradient: "from-purple-500/25 via-purple-500/5 to-transparent",
+    featured: true,
+  },
+  {
+    slug: "skin-chat-app",
+    title: "S.K.I.N Chat App",
+    tagline: "Real-time messaging with end-to-end encryption.",
+    year: "2024",
+    role: "Full Stack Developer",
+    accentIcon: "message-square",
+    summary:
+      "A privacy-first messaging application with end-to-end encrypted conversations, ephemeral media, and a real-time presence layer.",
+    problem:
+      "Most casual chat apps quietly retain everything. I wanted a messenger where the privacy guarantee was structural rather than a policy page — the server should not be able to read messages even if it wanted to.",
+    solution:
+      "S.K.I.N encrypts messages on-device before they ever hit the wire; Firebase relays ciphertext and stores nothing readable. Media messages self-destruct on a timer, and presence and typing indicators run in real-time using Firebase.",
+    outcome:
+      "Message delivery holds sub-100ms round trips on a normal connection, and the encryption architecture became the reference implementation I now teach in the academy's security module.",
+    features: [
+      "End-to-end encrypted one-to-one and group messaging",
+      "Ephemeral media with configurable self-destruct timers",
+      "Live presence, typing indicators and read receipts via Firebase",
+      "Offline message queue with automatic reconciliation on reconnect",
+      "Biometric app lock and encrypted local storage",
+    ],
+    tech: ["Flutter", "Firebase", "Provider"],
+    github: "https://github.com/bhadresh/skin-chat",
+    demo: "https://play.google.com/store/apps/details?id=com.chat.skin_chat_app&pcampaignid=web_share",
+    gradient: "from-sky-400/25 via-sky-400/5 to-transparent",
     featured: true,
   },
   {
@@ -176,114 +264,51 @@ export const projects = [
       "Ward-level heatmap surfacing recurring problem zones",
       "Multilingual interface — English, Tamil and French",
     ],
-    tech: ["Flutter", "Firebase", "Google Maps API", "Cloud Functions", "Node.js"],
+    tech: ["Flutter", "Firebase", "Cloud Functions", "Node.js"],
     github: "https://github.com/bhadresh/green-puducherry",
-    demo: "",
+    demo: "https://play.google.com/store/apps/details?id=com.green.pondy&pcampaignid=web_share",
     gradient: "from-emerald-400/25 via-emerald-400/5 to-transparent",
-    featured: true,
-  },
-  {
-    slug: "skin-chat-app",
-    title: "S.K.I.N Chat App",
-    tagline: "Real-time messaging with end-to-end encryption.",
-    year: "2024",
-    role: "Full Stack Developer",
-    accentIcon: "message-square",
-    summary:
-      "A privacy-first messaging application with end-to-end encrypted conversations, ephemeral media, and a real-time presence layer built on WebSockets.",
-    problem:
-      "Most casual chat apps quietly retain everything. I wanted a messenger where the privacy guarantee was structural rather than a policy page — the server should not be able to read messages even if it wanted to.",
-    solution:
-      "S.K.I.N encrypts messages on-device before they ever hit the wire; the server relays ciphertext and stores nothing readable. Media messages self-destruct on a timer, and presence and typing indicators run over a persistent socket channel rather than polling.",
-    outcome:
-      "Message delivery holds sub-100ms round trips on a normal connection, and the encryption architecture became the reference implementation I now teach in the academy's security module.",
-    features: [
-      "End-to-end encrypted one-to-one and group messaging",
-      "Ephemeral media with configurable self-destruct timers",
-      "Live presence, typing indicators and read receipts over WebSockets",
-      "Offline message queue with automatic reconciliation on reconnect",
-      "Biometric app lock and encrypted local storage",
-    ],
-    tech: ["Flutter", "Firebase", "WebSockets", "Node.js", "MongoDB", "Hive"],
-    github: "https://github.com/bhadresh/skin-chat",
-    demo: "",
-    gradient: "from-sky-400/25 via-sky-400/5 to-transparent",
     featured: true,
   },
 ];
 
 export const achievements = [
   {
-    category: "Leadership",
-    title: "Lead Technical Trainer",
-    org: "Ocean Academy",
-    year: "2023 — Present",
+    category: "Event Management",
+    title: "Food and Traffic Team Coordinator",
+    org: "OA Techfest",
+    year: "2025 — 2026",
     description:
-      "Own the mobile and full-stack curriculum end to end, from syllabus design through placement preparation for every cohort.",
-    icon: "crown",
-  },
-  {
-    category: "Workshops",
-    title: "Flutter Bootcamp Series",
-    org: "Regional Engineering Colleges",
-    year: "2024",
-    description:
-      "Ran 15+ hands-on workshops taking students from zero Dart experience to a deployed app inside a single weekend.",
-    icon: "presentation",
-  },
-  {
-    category: "Hackathons",
-    title: "Smart India Hackathon — Finalist",
-    org: "Government of India",
-    year: "2024",
-    description:
-      "Built and pitched a civic-tech reporting platform that became the foundation for the Green Puducherry App.",
-    icon: "trophy",
-  },
-  {
-    category: "Open Source",
-    title: "Flutter Package Contributions",
-    org: "pub.dev community",
-    year: "2023 — Present",
-    description:
-      "Contributed fixes and documentation to widely-used Flutter packages, plus published internal tooling for the academy.",
-    icon: "git-pull-request",
-  },
-  {
-    category: "Community",
-    title: "Developer Community Organiser",
-    org: "Puducherry Dev Circle",
-    year: "2023 — Present",
-    description:
-      "Co-organise monthly meetups connecting local student developers with working engineers and hiring teams.",
+      "Coordinated the traffic management team in OA Techfest 2025 and served as coordinator for both food and traffic teams in OA Techfest 2026.",
     icon: "users",
   },
   {
     category: "Volunteering",
-    title: "Digital Literacy Programme",
-    org: "Local Schools Initiative",
-    year: "2023",
+    title: "AI Knowledge Sharing & Portal Development",
+    org: "IBM Skill Build & NASSCOM Foundation CSR",
+    year: "2023 — Present",
     description:
-      "Taught foundational computing and programming to students in under-resourced schools across the region.",
+      "Visited 20+ colleges to share knowledge about AI. Created the checkcert.in portal for students to upload their certificates for verification.",
     icon: "heart-handshake",
   },
+
 ];
 
 export const techStack = [
-  { group: "Frontend", items: ["React", "Next.js", "Tailwind", "Framer Motion", "TypeScript"] },
-  { group: "Backend", items: ["Spring Boot", "Node.js", "Express", "GraphQL", "REST"] },
-  { group: "AI", items: ["TensorFlow Lite", "OpenCV", "LangChain", "Claude API", "ML Kit"] },
-  { group: "Cloud", items: ["Firebase", "AWS", "Vercel", "Cloud Functions"] },
-  { group: "Mobile", items: ["Flutter", "Dart", "Riverpod", "BLoC", "Android"] },
-  { group: "Database", items: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "Hive"] },
-  { group: "DevOps", items: ["Docker", "GitHub Actions", "Git", "CI/CD", "Nginx"] },
+  { group: "Programming", items: ["Dart", "JavaScript", "Java", "SQL"] },
+  { group: "Frontend", items: ["React", "Next.js", "Tailwind CSS", "Framer Motion", "HTML5", "CSS3"] },
+  { group: "Backend", items: ["Spring Boot", "Node.js", "Express", "REST APIs"] },
+  { group: "Mobile", items: ["Flutter", "Android", "Provider", "Play Store Deploy"] },
+  { group: "Databases", items: ["Firebase", "PostgreSQL", "MySQL", "Hive"] },
+  { group: "Cloud", items: ["Firebase Cloud", "Hostinger VPS", "GCP", "Vercel", "Cloud Functions"] },
+  { group: "Tools", items: ["Git", "GitHub", "Docker", "Postman", "Figma"] },
 ];
 
 // NOTE: sample data. To show live numbers, fetch the GitHub REST/GraphQL API
 // in a server component and replace this object.
 export const github = {
-  username: "bhadresh",
-  profileUrl: "https://github.com/bhadresh",
+  username: "Bhadresh7",
+  profileUrl: "https://github.com/Bhadresh7",
   totalContributions: 1247,
   currentStreak: 34,
   longestStreak: 96,
