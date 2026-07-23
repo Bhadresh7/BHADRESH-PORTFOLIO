@@ -3,13 +3,13 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { AnimatePresence, motion, useScroll, useMotionValueEvent } from "framer-motion";
-import { Command, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { navLinks, profile } from "@/data/portfolio";
 import ThemeToggle from "@/components/ThemeToggle";
 import Magnetic from "@/components/Magnetic";
 import { EASE } from "@/lib/motion";
 
-export default function Nav({ onOpenPalette }) {
+export default function Nav() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const { scrollY } = useScroll();
@@ -60,14 +60,6 @@ export default function Nav({ onOpenPalette }) {
           </ul>
 
           <div className="flex items-center gap-2.5">
-            <button
-              onClick={onOpenPalette}
-              className="hidden items-center gap-2 rounded-full border border-line px-3.5 py-2 font-display text-[11px] tracking-wider text-muted transition-colors hover:border-accent hover:text-accent-ink sm:flex"
-              aria-label="Open command palette"
-            >
-              <Command size={13} />
-              <span>K</span>
-            </button>
 
             <ThemeToggle />
 
