@@ -4,7 +4,6 @@ import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { ArrowLeft, ArrowUpRight, Check, ExternalLink } from "lucide-react";
-import { Github } from "@/components/BrandIcons";
 import ProjectVisual from "@/components/ProjectVisual";
 import Footer from "@/components/Footer";
 import Magnetic from "@/components/Magnetic";
@@ -165,19 +164,6 @@ export default function ProjectDetail({ project, next }) {
                 </div>
 
                 <div className="space-y-3 border-t border-line pt-5">
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="flex items-center justify-between rounded-xl border border-line bg-surface px-5 py-4 font-display text-xs uppercase tracking-[0.14em] transition-colors hover:border-accent hover:text-accent-ink"
-                    >
-                      <span className="inline-flex items-center gap-2.5">
-                        <Github size={15} /> Source code
-                      </span>
-                      <ArrowUpRight size={14} />
-                    </a>
-                  )}
 
                   {project.demo ? (
                     <a

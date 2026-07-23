@@ -57,16 +57,24 @@ export default function About() {
           {/* left — sticky visual */}
           <motion.div style={{ y: parallaxY }} className="md:sticky md:top-32 md:self-start">
             <Reveal>
-              <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-line bg-surface">
+              <div className="group relative aspect-[4/5] overflow-hidden rounded-2xl border border-line bg-surface">
                 <Image
                   src="/profile.jpg"
                   alt={profile.fullName}
                   fill
-                  className="object-cover"
+                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"
                   sizes="(max-width: 768px) 100vw, 50vw"
                   priority
                 />
-                <div className="absolute inset-0 border border-line-strong rounded-2xl pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-0 transition-opacity duration-700 ease-out group-hover:opacity-100 flex flex-col justify-end p-8">
+                  <div className="translate-y-4 opacity-0 transition-all duration-700 ease-out group-hover:translate-y-0 group-hover:opacity-100">
+                    <h3 className="font-display text-3xl font-bold text-white mb-2">{profile.fullName}</h3>
+                    <p className="text-white/90 text-base font-medium leading-relaxed">
+                      Software Developer and Technical Trainer
+                    </p>
+                  </div>
+                </div>
+                <div className="absolute inset-0 border border-line-strong rounded-2xl pointer-events-none transition-colors duration-700 group-hover:border-white/20" />
               </div>
             </Reveal>
           </motion.div>
@@ -76,9 +84,8 @@ export default function About() {
             {about.paragraphs.map((p, i) => (
               <Reveal key={i} delay={i * 0.08}>
                 <p
-                  className={`mb-7 leading-[1.85] ${
-                    i === 0 ? "text-lg text-text md:text-xl" : "text-base text-muted"
-                  }`}
+                  className={`mb-7 leading-[1.85] ${i === 0 ? "text-lg text-text md:text-xl" : "text-base text-muted"
+                    }`}
                 >
                   {p}
                 </p>

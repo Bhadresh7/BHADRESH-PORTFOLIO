@@ -4,7 +4,6 @@ import { useRef } from "react";
 import Link from "next/link";
 import { motion, useScroll, useTransform, useMotionValue, useSpring } from "framer-motion";
 import { ArrowUpRight, ExternalLink } from "lucide-react";
-import { Github } from "@/components/BrandIcons";
 import { projects } from "@/data/portfolio";
 import SectionHeading from "@/components/SectionHeading";
 import ProjectVisual from "@/components/ProjectVisual";
@@ -97,17 +96,6 @@ function ProjectCard({ project, index }) {
         <div className="mt-9 flex flex-wrap items-center gap-3">
 
 
-          {project.github && (
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noreferrer noopener"
-              aria-label={`${project.title} on GitHub`}
-              className="grid h-11 w-11 place-items-center rounded-full border border-line text-muted transition-colors hover:border-accent hover:text-accent-ink"
-            >
-              <Github size={16} />
-            </a>
-          )}
 
           {project.demo && (
             <a
